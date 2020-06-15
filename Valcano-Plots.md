@@ -1,8 +1,4 @@
 ## To generate volcano plot
-
-setwd("D:/NIAB/Neelam/Manuscript1/Valcano");dir()
-rm(list=ls())
-
 ### Click here ot download the data from github 
 ```
 res <- read.table("DEG_WGS.txt.txt", header=TRUE)
